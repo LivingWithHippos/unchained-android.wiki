@@ -2,7 +2,7 @@ Lista di comandi e cartelle utili per utilizzare la scheda.
 
 Cartella server: /var/www, viene servito il file index.php
 
-Il servizio è in /etc/init.d/lampionet_services
+Il servizio è in /etc/init.d/lampionet_services, `/etc/init.d/lampionet_services restart` per riavviarlo
 
 ```shell
 Lampionet:/lampionet# ls
