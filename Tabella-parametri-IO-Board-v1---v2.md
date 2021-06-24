@@ -23,81 +23,81 @@
 |21|1| Presa 2 Coperchio chiuso |  |
 |22|1| Presa 2 Blocco inserito |  |
 |23|0| Presa 2 Blocco disinserito |  |
-|24|0|  |  |
-|25|0|  |  |
-|26|0|  |  |
-|27|0|  |  |
-|28|0|  |  |
-|29|0|  |  |
-|30|0|  |  |
-|31|0|  |  |
-|32|0|  |  |
-|33|0.1|  |  |
-|34|4070|  |  |
-|35|37.7|  |  |
-|36|1|  |  |
-|37|1|  |  |
-|38|12.2|  |  |
-|39|12.3|  |  |
-|40|1000000|  |  |
-|41|1000000|  |  |
-|42|0|  |  |
-|43|0|  |  |
-|44|0|  |  |
-|45|0|  |  |
-|46|0|  |  |
-|47|0|  |  |
-|48|0|  |  |
-|49|0|  |  |
-|50|0|  |  |
-|51|0|  |  |
-|52|0|  |  |
-|53|0|  |  |
-|54|0|  |  |
-|55|0|  |  |
-|56|0|  |  |
-|57|0|  |  |
-|58|0|  |  |
-|59|0|  |  |
-|60|0|  |  |
-|61|0|  |  |
-|62|0|  |  |
-|63|0|  |  |
-|64|0|  |  |
-|65|0|  |  |
-|66|1|  |  |
-|67|0|  |  |
-|68|0|  |  |
-|69|0|  |  |
-|70|0|  |  |
-|71|0|  |  |
-|72|0|  |  |
-|73|0|  |  |
-|74|0|  |  |
-|75|0|  |  |
-|76|39.22|  |  |
-|77|39.22|  |  |
-|78|0x00FF0000|  |  |
-|83|0x00FF0000|  |  |
-|88|0x0000FF00|  |  |
-|93|0x0000FF00|  |  |
-|98|0|  |  |
-|99|0|  |  |
-|100|0|  |  |
-|101|0|  |  |
-|102|0|  |  |
-|103|0|  |  |
-|104|0|  |  |
-|105|0|  |  |
-|106|0|  |  |
-|107|0|  |  |
-|108|0|  |  |
-|109|0|  |  |
-|110|0|  |  |
-|111|0|  |  |
-|112|0|  |  |
-|113|0|  |  |
-|1000|0|  |  |
+|24|0| Presa 2 Presenza Spina |  |
+|25|0| Presa libero 0 |  |
+|26|0| Presa libero 1 |  |
+|27|0| Presa libero 2 |  |
+|28|0| Presa libero 3 |  |
+|29|0| Presa libero 4 |  |
+|30|0| Presa libero 5 |  |
+|31|0| Presa libero 6 |  |
+|32|0| Presa libero 7 |  |
+|33|0.1| Livello tensione batteria (V) |  |
+|34|4070| Luminosità ambientale |  |
+|35|37.7| Temperatura scheda |  |
+|36|1| Conteggio 1 parte alta |  |
+|37|1| Conteggio 1 parte bassa |  |
+|38|12.2|  Conteggio 2 parte alta |  |
+|39|12.3| Conteggio 2 parte bassa |  |
+|40|1000000| Analogica di ingresso per stato veicolo 1 (CP) |  |
+|41|1000000| Analogica di ingresso per stato veicolo 2 (CP) |  |
+|42|0| Analogica di ingresso per resistor coding 1 |  |
+|43|0| Analogica di ingresso per resistor coding 2 |  |
+|44|0| Tempo tra impulsi per contatore 1 |  |
+|45|0| Tempo tra impulsi per contatore 2  |  |
+|46|0| Ingressi di espansione (non integrati) |  |
+|47|0| Ingressi di espansione (non integrati) |  |
+|48|0| Ingressi di espansione (non integrati) |  |
+|49|0| Ingressi di espansione (non integrati) |  |
+|50|0| Ingressi di espansione (non integrati) |  |
+|51|0| Ingressi di espansione (non integrati) |  |
+|52|0| Ingressi di espansione (non integrati) |  |
+|53|0| Ingressi di espansione (non integrati) |  |
+|54|0| Ingressi di espansione (non integrati) |  |
+|55|0| Ingressi di espansione (non integrati) |  |
+|56|0| Ingressi di espansione (non integrati) |  |
+|57|0| Ingressi di espansione (non integrati) |  |
+|58|0| Ingressi di espansione (non integrati) |  |
+|59|0| Ingressi di espansione (non integrati) |  |
+|60|0| Comando contattore 1 |  |
+|61|0| Comando contattore 2 |  |
+|62|0| Comando chiusura blocco 1 |  |
+|63|0| Comando apertura blocco 1 |  |
+|64|0| Comando chiusura blocco 2 |  |
+|65|0| Comando apertura blocco 2 |  |
+|66|1| Comando resistenza di riscaldamento |  |
+|67|0| Comando Ventilazione interna |  |
+|68|0| Comando Ventilazione esterna |  |
+|69|0| non integrati |  |
+|70|0| non integrati |  |
+|71|0| non integrati |  |
+|72|0| non integrati |  |
+|73|0| non integrati |  |
+|74|0| non integrati |  |
+|75|0| non integrati |  |
+|76|39.22| Valori PWM in uscita Stato veicolo presa 1  |  |
+|77|39.22| Valori PWM in uscita Stato veicolo presa 2 |  |
+|78|0x00FF0000| Led 1 |  |
+|83|0x00FF0000| Led 2 |  |
+|88|0x0000FF00| Led 3 |  |
+|93|0x0000FF00| Led 4 |  |
+|98|0| Uscite di espansione (non integrati) |  |
+|99|0| Uscite di espansione (non integrati) |  |
+|100|0| Uscite di espansione (non integrati) |  |
+|101|0| Uscite di espansione (non integrati) |  |
+|102|0| Uscite di espansione (non integrati) |  |
+|103|0| Uscite di espansione (non integrati) |  |
+|104|0| Uscite di espansione (non integrati) |  |
+|105|0| Uscite di espansione (non integrati) |  |
+|106|0| Uscite di espansione (non integrati) |  |
+|107|0| Uscite di espansione (non integrati) |  |
+|108|0| Uscite di espansione (non integrati) |  |
+|109|0| Uscite di espansione (non integrati) |  |
+|110|0| Uscite di espansione (non integrati) |  |
+|111|0| Uscite di espansione (non integrati) |  |
+|112|0| Uscite di espansione (non integrati) |  |
+|113|0| Uscite di espansione (non integrati) |  |
+|1000|0| stato connessione scheda |  |
 |346|0|  |  |
 |314|13.5|  |  |
 |315|10.5|  |  |
