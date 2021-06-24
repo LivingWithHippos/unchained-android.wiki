@@ -98,41 +98,41 @@
 |112|0| Uscite di espansione (non integrati) |  |
 |113|0| Uscite di espansione (non integrati) |  |
 |1000|0| stato connessione scheda |  |
-|346|0|  |  |
-|314|13.5|  |  |
-|315|10.5|  |  |
-|316|10.5|  |  |
-|317|7.5|  |  |
-|318|7.5|  |  |
-|319|4.5|  |  |
-|320|4.5|  |  |
-|321|1.5|  |  |
-|322|1.5|  |  |
-|323|0|  |  |
-|324|0|  |  |
-|325|0|  |  |
-|326|13.5|  |  |
-|327|10.5|  |  |
-|328|10.5|  |  |
-|329|7.5|  |  |
-|330|7.5|  |  |
-|331|4.5|  |  |
-|332|4.5|  |  |
-|333|1.5|  |  |
-|334|1.5|  |  |
-|335|0|  |  |
-|336|0|  |  |
-|337|0|  |  |
-|338|470|  |  |
-|339|5|  |  |
-|340|300|  |  |
-|341|49.8|  |  |
-|342|300|  |  |
-|343|49.8|  |  |
-|344|20|  |  |
-|345|LAMP_00_00_008|  |  |
-|500|vuoto|  |  |
-|501|1|  |  |
-|1001|0|  |  |
-|700|255|  |  |
-|900|vuoto|  |  |
+|346|0| simulatore ingressi |  |
+|314|13.5| PresaA_StatoA_Max |  |
+|315|10.5| PresaA_StatoA_Min |  |
+|316|10.5| PresaA_StatoB_Max |  |
+|317|7.5| PresaA_StatoB_Min |  |
+|318|7.5| PresaA_StatoC_Max |  |
+|319|4.5| PresaA_StatoC_Min |  |
+|320|4.5| PresaA_StatoD_Max |  |
+|321|1.5| PresaA_StatoD_Min |  |
+|322|1.5| PresaA_StatoE_Max |  |
+|323|0| PresaA_StatoE_Min |  |
+|324|0| PresaA_StatoF_Max |  |
+|325|0| PresaA_StatoF_Min |  |
+|326|13.5| PresaB_StatoA_Max |  |
+|327|10.5| PresaB_StatoA_Min |  |
+|328|10.5| PresaB_StatoB_Max |  |
+|329|7.5| PresaB_StatoB_Min |  |
+|330|7.5| PresaB_StatoC_Max |  |
+|331|4.5| PresaB_StatoC_Min |  |
+|332|4.5| PresaB_StatoD_Max |  |
+|333|1.5| PresaB_StatoD_Min |  |
+|334|1.5| PresaB_StatoE_Max |  |
+|335|0| PresaB_StatoE_Min |  |
+|336|0| PresaB_StatoF_Max |  |
+|337|0| PresaB_StatoF_Min |  |
+|338|470| Resistenza Pull Up (Ohm) |  |
+|339|5| Tensione Vcc (V/10) |  |
+|340|300| Tempo comandi presa A	  (msec) |  |
+|341|49.8| Potenza comandi presa A (/255) |  |
+|342|300| Tempo comandi presa B	  (msec)  |  |
+|343|49.8| Potenza comandi presa B (/255)  |  |
+|344|20| Timeout comunicazione (sec) |  |
+|345|LAMP_00_00_008| Firmware |  |
+|500|vuoto| badge |  |
+|501|1| stato antenna |  |
+|1001|0| connessione |  |
+|700|255| luminosità monitor |  |
+|900|vuoto| provider autenticazione |  |
