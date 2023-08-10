@@ -1,4 +1,4 @@
-Kodi and Unchained can be set up to easily play a media on a different device (e.g. phone -> tv).
+Kodi and Unchained can be set up to easily play a media on a different device (e.g. phone -> tv). App must be on the same network (unless you're exposing Kodi to the internet)
 
 ## 1. Configure Kodi
 
