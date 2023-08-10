@@ -1,4 +1,4 @@
-Since release 4.2.1-beta a search engine is officially available for Unchained. The Play Store release will have only the ETree plugin to avoid possible issues. The GitHub Action apks and the Github release apk (unless I forget) will have all the plugins from the `extra_assets/plugins` folder installed.
+Since release 4.2.1-beta a search engine is officially available for Unchained. By default no plugin is installed to avoid issues, on the search page the manage plugins page can be accessed to install plugins. Plugins have been moved to another repo, the ones in this repo will be removed sooner or later.
 
 Creating new plugins should be easy if you know regular expressions and a tiny bit of HTML. A more complete guide will be written here in the future.
 
