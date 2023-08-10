@@ -17,7 +17,6 @@ Kodi and Unchained can be set up to easily play a media on a different device (e
 - Under `Settings -> Kodi` tap on `Manage Kodi Devices` and then `Add device`, and fill the fields by using what you put inside Kodi. If everything is correct the `Test` button should confirm it
 - check if `show kodi button` is enabled under `Settings -> Download Details`
 
+<img width="500" alt="unchained_kodi_01" src="https://github.com/LivingWithHippos/unchained-android/assets/11230770/833682c8-f9c4-4d99-9be5-8a036e46c376">
 
-<img width="527" alt="unchained_kodi_01" src="https://github.com/LivingWithHippos/unchained-android/assets/11230770/12c3f56b-0732-40ab-9b19-86f425b92009">
-
-<img width="527" alt="unchained_kodi_02" src="https://github.com/LivingWithHippos/unchained-android/assets/11230770/9f0f9129-7f8e-41bf-bcf9-09bb53b5ea95">
+<img width="500" alt="unchained_kodi_02" src="https://github.com/LivingWithHippos/unchained-android/assets/11230770/aeb2e6c0-80b5-4c8a-a18f-918fa52c203a">
